@@ -1,5 +1,5 @@
-const CACHE = "pixel-studio-20b4ea333a0e";
-const FILES = ["./","./assets/AnimationExport.worker-wHY2iP5w.js","./assets/WorkRender.worker-CMhWRTHf.js","./assets/core-BCBCSzK3.js","./assets/index-Bp3gC88I.css","./assets/index-CExC6WRD.js","./assets/index-COrgPaa1.js","./assets/index-D9rFZN2M.js","./icon-180.png","./icon-512.png","./index.html","./licenses/WebView2-LICENSE.txt","./licenses/_tauri-apps_api-LICENSE-MIT.txt","./licenses/fast-png-LICENSE.txt","./licenses/fflate-LICENSE.txt","./licenses/gifenc-LICENSE.md.txt","./licenses/iobuffer-LICENSE.txt","./licenses/react-LICENSE.txt","./licenses/react-dom-LICENSE.txt","./licenses/scheduler-LICENSE.txt","./manifest.webmanifest"];
+const CACHE = "pixel-studio-5db8e5caf4fd";
+const FILES = ["./","./assets/AnimationExport.worker-wHY2iP5w.js","./assets/WorkRender.worker-CMhWRTHf.js","./assets/core-BCBCSzK3.js","./assets/index-B1CWZPuS.js","./assets/index-Bp3gC88I.css","./assets/index-CExC6WRD.js","./assets/index-COrgPaa1.js","./icon-180.png","./icon-512.png","./index.html","./licenses/WebView2-LICENSE.txt","./licenses/_tauri-apps_api-LICENSE-MIT.txt","./licenses/fast-png-LICENSE.txt","./licenses/fflate-LICENSE.txt","./licenses/gifenc-LICENSE.md.txt","./licenses/iobuffer-LICENSE.txt","./licenses/react-LICENSE.txt","./licenses/react-dom-LICENSE.txt","./licenses/scheduler-LICENSE.txt","./manifest.webmanifest"];
 self.addEventListener("install", (e) => {
   e.waitUntil(
     caches.open(CACHE).then((c) =>
